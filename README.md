@@ -51,7 +51,3 @@ The cutoff z separates owners by environmental valuation. Fields q1 and q2 give 
 | 3 | 0.85 | 0.40138 | 0.61961 | 2.13533 |
 
 Gross gains are 0.00094 and 0.06454 for d = 2 and 3 respectively. The corresponding detection thresholds are 0.81818 and 0.64286. At zero subsidy and perfect verification, pass-through is 0.6667 under uniform preferences and 0.7135 under Beta(2,2).
-
-## Scope of reproduction
-
-Section 6.2 and Figure 6 describe a separate laboratory experiment. Reproducing those measurements requires the prototype software, Fabric configuration and chaincode, Caliper workload definitions, test inputs and raw logs. Those materials were unavailable. The manuscript describes different network configurations for the deployment and benchmark, so the tested configuration needs confirmation. The simulations use no fleet observations or measured detection rates.
